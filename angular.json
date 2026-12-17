@@ -41,6 +41,9 @@
               {
                 "input": "node_modules/@progress/kendo-theme-default/dist/all.css"
               },
+              "src/assets/css/aos.css",
+              "src/assets/css/bootstrap.min.css",
+              "src/assets/css/main.css",
               "src/styles.scss"
             ],
             "scripts": [],

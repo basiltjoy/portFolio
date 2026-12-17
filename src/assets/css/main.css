@@ -2383,13 +2383,13 @@ img {
           box-shadow: 0px 5px 25px 0px rgba(0, 0, 0, 0.2);
 }
 
-@font-face {
+/* @font-face {
   font-family: 'Nucleo Outline';
   src: url("../fonts/nucleo-outline.eot");
   src: url("../fonts/nucleo-outline.eot") format("embedded-opentype"), url("../fonts/nucleo-outline.woff2") format("woff2"), url("../fonts/nucleo-outline.woff") format("woff"), url("../fonts/nucleo-outline.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
-}
+} */
 
 /*------------------------
 	base class definition

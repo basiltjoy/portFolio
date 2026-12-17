@@ -1,9 +1,10 @@
 import { Component, EventEmitter, Output } from '@angular/core';
 
 @Component({
-  selector: 'app-toggler',
-  templateUrl: './toggler.component.html',
-  styleUrls: ['./toggler.component.scss'],
+    selector: 'app-toggler',
+    templateUrl: './toggler.component.html',
+    styleUrls: ['./toggler.component.scss'],
+    standalone: false
 })
 export class TogglerComponent {
   @Output() valueChange = new EventEmitter();
