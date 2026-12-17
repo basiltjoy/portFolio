@@ -78,10 +78,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "portFolioV13:build:production"
+              "buildTarget": "portFolioV13:build:production"
             },
             "development": {
-              "browserTarget": "portFolioV13:build:development"
+              "buildTarget": "portFolioV13:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -89,7 +89,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "portFolioV13:build"
+            "buildTarget": "portFolioV13:build"
           }
         },
         "test": {
