@@ -3,3 +3,21 @@
     margin-bottom: 30px;
     line-height: 1.4em;
 }
+
+.tech-list {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+.tech-list > li {
+  padding-left: 0;
+  margin-bottom: 8px;
+}
+.tech-list ul {
+  padding-left: 20px;
+  margin-top: 8px;
+  list-style-type: circle;
+}
+.tech-list ul li {
+  margin-bottom: 6px;
+  line-height: 1.6;
+}
