@@ -15,17 +15,18 @@ jobs:
     steps:
       # Step 1: Checkout code
       - name: Checkout Repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       # Step 2: Setup Node.js
       - name: Setup Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 22
+          cache: 'npm'
 
       # Step 3: Install dependencies
       - name: Install Dependencies
-        run: npm ci
+        run: npm ci --legacy-peer-deps
 
       # Step 4: Install Angular CLI globally (ensures ng command works)
       - name: Install Angular CLI
@@ -40,4 +41,4 @@ jobs:
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: gh-pages
-          folder: dist/portFolioV13
+          folder: dist/portFolioV13/browser
