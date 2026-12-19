@@ -34,7 +34,7 @@ jobs:
 
       # Step 5: Build Angular app for production
       - name: Build Angular App
-        run: ng build --configuration production --base-href /portFolioV13/
+        run: npx ng build --configuration production --base-href /portFolio/
 
       # Step 6: Deploy to GitHub Pages
       - name: Deploy to GitHub Pages
