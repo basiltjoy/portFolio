@@ -50,6 +50,7 @@
             "browser": "src/main.ts"
           },
           "configurations": {
+            "baseHref": "/portFolio/",
             "production": {
               "budgets": [
                 {
