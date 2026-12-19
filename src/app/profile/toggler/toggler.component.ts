@@ -1,19 +1,20 @@
 import { Component, EventEmitter, Output } from '@angular/core';
 
 @Component({
-    selector: 'app-toggler',
-    templateUrl: './toggler.component.html',
-    styleUrls: ['./toggler.component.scss'],
-    standalone: false
+  selector: 'app-toggler',
+  templateUrl: './toggler.component.html',
+  styleUrls: ['./toggler.component.scss'],
+  standalone: false
 })
 export class TogglerComponent {
   @Output() valueChange = new EventEmitter();
-
+  isChecked: boolean = false;
+  
   ngOnInit() { }
 
   constructor() { }
 
-  isChecked: boolean = false;
+  
 
   valueChanged(isChecked: any) {
     const gridElement = document.getElementById('grid');
@@ -33,19 +34,24 @@ export class TogglerComponent {
     });
 
     const pageContent = document.querySelector('.page-content');
-    console.log(pageContent)
+
     if (isChecked) {
-      console.log('Checkbox is ON');
+      document.body.classList.add('dark-mode');
       document.body.style.backgroundColor = '#333';
+
       if (pageContent) {
         (pageContent as HTMLElement).style.backgroundColor = '#333';
         const childElements = pageContent.querySelectorAll('div, ul');
         childElements.forEach((element) => {
+
+          if (element.closest('.page-header')) {
+            return;
+          }
+
           (element as HTMLElement).style.backgroundColor = '#333';
-          console.log('aaaaaaa', element);
           switch (true) {
             case element.classList.contains('hero-container'):
-              (element as HTMLElement).style.color = '#aaa';
+              (element as HTMLElement).style.color = '#f8fafc';
               break;
             case element.classList.contains('card-body'):
               (element as HTMLElement).style.color = '#aaa';
@@ -84,7 +90,6 @@ export class TogglerComponent {
         });
       });
 
-      console.log('Checkbox is OFF');
       document.body.style.backgroundColor = '';
       if (pageContent) {
         (pageContent as HTMLElement).style.backgroundColor = '';
