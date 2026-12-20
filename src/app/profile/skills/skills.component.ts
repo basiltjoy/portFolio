@@ -1,22 +1,67 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
+
+export interface SkillGroup {
+  category: string;
+  items: string[];
+}
 
 @Component({
-    selector: 'app-skills',
-    templateUrl: './skills.component.html',
-    styleUrls: ['./skills.component.scss'],
-    standalone: false
+  selector: 'app-skills',
+  templateUrl: './skills.component.html',
+  styleUrls: ['./skills.component.scss'],
+  standalone: false,
 })
-export class SkillsComponent implements OnInit {
-
-  skills:any={
-    technologies:[{name:"Java, J2EE, Spring, C#",percent:90,remark:'excellent'}, {name:"PHP",percent:70,remark:'good'},{name:"Android",percent:90,remark:'excellent'},{name:"Python, C++",percent:70,remark:'very-good'}, {name:"JavaScript, BootStrap, Angular", percent:90,remark:'excellent'}],
-    tools:[{name:"Git",percent:90,remark:'excellent'},{name:"Office",percent:90,remark:'excellent'},{name:"Linux, Windows",percent:70,remark:'very-good'},{name:"MySql, PgSql",percent:90,remark:'excellent'},{name:"Docker, Kubernetes",percent:50,remark:'average'}],
-    methodologies:[{name:"Scrum",percent:70,remark:'very-good'},{name:"Uml",percent:90,remark:'excellent'},{name:"Disign Thinking",percent:70,remark:'good'},{name:"TDD",percent:90,remark:'excellent'},{name:"DevOps",percent:50,remark:'average'}]
-  };
-  
-  constructor() { }
-
-  ngOnInit(): void {
-  }
-
+export class SkillsComponent {
+  readonly skillGroups: SkillGroup[] = [
+    {
+      category: 'Frontend Engineering',
+      items: [
+        'Angular (v7–v21)',
+        'Angular Signals',
+        'RxJS',
+        'TypeScript',
+        'JavaScript (ES6+)',
+        'React',
+        'HTML5 & CSS3 / SCSS',
+        'PrimeNG',
+        'DevExtreme',
+        'Ng-Zorro Ant Design',
+        'Angular Material',
+        'Bootstrap',
+      ],
+    },
+    {
+      category: 'Backend & APIs',
+      items: [
+        'Python (FastAPI, Django)',
+        'ASP.NET Core',
+        'C#',
+        'Node.js (Express)',
+        'RESTful APIs',
+        'SQLAlchemy & Alembic',
+        'JWT / HttpOnly Auth',
+      ],
+    },
+    {
+      category: 'Databases',
+      items: [
+        'Microsoft SQL Server',
+        'PostgreSQL',
+        'MySQL',
+        'SQL Stored Procedures',
+      ],
+    },
+    {
+      category: 'DevOps, Tools & Analytics',
+      items: [
+        'Git & GitLab',
+        'GitHub Actions CI/CD',
+        'Azure DevOps',
+        'Docker',
+        'Power BI',
+        'MS Office Tools',
+        'Agile / Scrum',
+      ],
+    },
+  ];
 }
